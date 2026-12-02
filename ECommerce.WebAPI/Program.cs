@@ -70,6 +70,8 @@ builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
             || host == "kadir.infinityfreeapp.com"
             || host.EndsWith(".trycloudflare.com")
             || host.EndsWith(".sslip.io")
+            || host.EndsWith(".amplify.app")
+            || host.EndsWith(".amplifyapp.com")
             || host == "kadiryilmaz.online"
             || host.EndsWith(".kadiryilmaz.online");
     })
